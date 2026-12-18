@@ -1,5 +1,6 @@
 # Data Structures Class Project
 > Angel Manzano - December 17,2026
+
 This is a project implemented using C++ for a Data Structures class at CUCEI - UdeG.
 What I'm aiming to do is make some improvements in the implementation - things that go beyond the class assesment.
 
