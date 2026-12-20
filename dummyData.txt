@@ -1,0 +1,166 @@
+1
+San Pedro Tlaquepaque
+Parian Centro
+555-202
+10 a.m.
+7 p.m.
+1
+Zapopan Centro
+Av. Patria 100
+555-101
+9 a.m.
+6 p.m.
+2
+Zapopan Centro
+San Pedro Tlaquepaque
+22
+2
+Zapopan Centro
+Tetlan
+44
+5
+1
+Tetlan
+Parque de la solidaridad
+555-203
+9 a.m.
+6 p.m.
+5
+1
+Centro
+Calle 1
+555-101
+8 a.m.
+8 p.m.
+5
+1
+Norte
+Av 2
+555-102
+8 a.m.
+8 p.m.
+5
+1
+Sur
+Blvd 3
+555-103
+8 a.m.
+8 p.m.
+5
+1
+Este
+Camino 4
+555-104
+8 a.m.
+8 p.m.
+5
+1
+Oeste
+Calle 5
+555-105
+8 a.m.
+8 p.m.
+5
+1
+Aeropuerto
+Carr 6
+555-106
+12 a.m.
+11:59 p.m.
+5
+1
+Aduana
+Zona 7
+555-107
+9 a.m.
+5 p.m.
+5
+1
+Matriz
+Centro 8
+555-108
+12 a.m.
+11:59 p.m.
+5
+2
+Centro
+Norte
+15
+2
+Centro
+Sur
+10
+2
+Centro
+Este
+12
+2
+Centro
+Oeste
+18
+2
+Centro
+Matriz
+5
+2
+Norte
+Sur
+25
+2
+Norte
+Aeropuerto
+8
+2
+Norte
+Aduana
+30
+2
+Norte
+Matriz
+14
+2
+Sur
+Este
+22
+2
+Sur
+Aeropuerto
+35
+2
+Sur
+Matriz
+11
+2
+Este
+Oeste
+40
+2
+Este
+Aduana
+16
+2
+Este
+Aeropuerto
+28
+2
+Oeste
+Aduana
+20
+2
+Oeste
+Aeropuerto
+33
+2
+Oeste
+Matriz
+19
+2
+Aeropuerto
+Aduana
+4
+2
+Aduana
+Matriz
+9
+5
+0
