@@ -5,8 +5,6 @@
 #include <stdexcept>
 #include <limits>
 
-#include "vertex.h"
-#include "edge.h"
 #include "graph.h"
 
 CLIController::CLIController(Graph* ng) {
