@@ -74,19 +74,17 @@ bool Graph::addRoute(const std::string& originName, const std::string& destinati
 
 	if ( !origin || !destination ) return false;
 
-	Edge* aux;
+	Edge* aux = new Edge(destination,
+			     weight,
+			     origin->getEdge());
 
-	origin->setEdge( new Edge() );
-	aux = origin->getEdge();
+	origin->setEdge( aux );
 
-	aux->setDestination(destination);
-	aux->setWeight(weight);
+	aux = new Edge(origin,
+		       weight,
+		       destination->getEdge());
 
-	destination->setEdge( new Edge() );
-	aux = destination->getEdge();
-
-	aux->setDestination(origin);
-	aux->setWeight(weight);
+	destination->setEdge( aux );
 
 	return true;
 }
@@ -101,13 +99,11 @@ void Graph::removeBidirectionalRoutes(Vertex* v2remove) const {
 
 	while ( v2removeEdge ) {
 		Vertex* dest = v2removeEdge->getDestination();
-		removeRoute2Dest(v2remove, dest);
-		removeRoute2Dest(dest, v2remove);
 
-		tmpEdge = v2removeEdge;
 		v2removeEdge = v2removeEdge->getNext();
 
-		delete tmpEdge;
+		removeRoute2Dest(v2remove, dest);
+		removeRoute2Dest(dest, v2remove);
 	}
 }
 
