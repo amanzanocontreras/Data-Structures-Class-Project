@@ -25,4 +25,4 @@ if $build; then
 fi
 
 echo ""
-"$app" < "$script_dir/dummyData.txt"
+"$app" < "$script_dir/dummyData.txt" > "${app}_run.log"
