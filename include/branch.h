@@ -11,11 +11,11 @@ class Branch {
 		std::string openingHour;
 		std::string closingHour;
 	public:
-		Branch(const std::string& name        = "",
-		       const std::string& direction   = "",
-		       const std::string& phoneNumber = "",
-		       const std::string& openingHour = "",
-		       const std::string& closingHour = "");
+		Branch(const std::string& name,
+		       const std::string& direction,
+		       const std::string& phoneNumber,
+		       const std::string& openingHour,
+		       const std::string& closingHour);
 
 		const std::string& getName() const;
 		const std::string& getDirection() const;

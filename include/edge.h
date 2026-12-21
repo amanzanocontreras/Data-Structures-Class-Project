@@ -10,8 +10,8 @@ class Edge {
                 Vertex* destination;
 
         public:
-                Edge(Vertex* destination = nullptr,
-		     int weight = 0,
+                Edge(Vertex* destination,
+		     int weight,
 		     Edge* next = nullptr);
 
                 int getWeight() const;
