@@ -328,4 +328,293 @@ Aduana
 3
 Matriz
 5
+1
+San Pedro Tlaquepaque
+Parian Centro
+555-202
+10 a.m.
+7 p.m.
+1
+Zapopan Centro
+Av. Patria 100
+555-101
+9 a.m.
+6 p.m.
+2
+Zapopan Centro
+San Pedro Tlaquepaque
+22
+1
+Tetlan
+Parque de la solidaridad
+555-203
+9 a.m.
+6 p.m.
+2
+Tetlan
+San Pedro Tlaquepaque
+12
+2
+Tetlan
+Zapopan Centro
+44
+1
+Centro
+Calle 1
+555-101
+8 a.m.
+8 p.m.
+2
+Centro
+San Pedro Tlaquepaque
+13
+2
+Centro
+Zapopan Centro
+13
+2
+Centro
+Tetlan
+13
+1
+Norte
+Av 2
+555-102
+8 a.m.
+8 p.m.
+2
+Norte
+San Pedro Tlaquepaque
+14
+2
+Norte
+Zapopan Centro
+14
+2
+Norte
+Tetlan
+14
+2
+Norte
+Centro
+15
+1
+Sur
+Blvd 3
+555-103
+8 a.m.
+8 p.m.
+2
+Sur
+San Pedro Tlaquepaque
+15
+2
+Sur
+Zapopan Centro
+15
+2
+Sur
+Tetlan
+15
+2
+Sur
+Centro
+10
+2
+Sur
+Norte
+25
+1
+Este
+Camino 4
+555-104
+8 a.m.
+8 p.m.
+2
+Este
+San Pedro Tlaquepaque
+16
+2
+Este
+Zapopan Centro
+16
+2
+Este
+Tetlan
+16
+2
+Este
+Centro
+12
+2
+Este
+Norte
+16
+2
+Este
+Sur
+22
+1
+Oeste
+Calle 5
+555-105
+8 a.m.
+8 p.m.
+2
+Oeste
+San Pedro Tlaquepaque
+17
+2
+Oeste
+Zapopan Centro
+17
+2
+Oeste
+Tetlan
+17
+2
+Oeste
+Centro
+18
+2
+Oeste
+Norte
+17
+2
+Oeste
+Sur
+17
+2
+Oeste
+Este
+40
+1
+Aeropuerto
+Carr 6
+555-106
+12 a.m.
+11:59 p.m.
+2
+Aeropuerto
+San Pedro Tlaquepaque
+18
+2
+Aeropuerto
+Zapopan Centro
+18
+2
+Aeropuerto
+Tetlan
+18
+2
+Aeropuerto
+Centro
+18
+2
+Aeropuerto
+Norte
+8
+2
+Aeropuerto
+Sur
+35
+2
+Aeropuerto
+Este
+28
+2
+Aeropuerto
+Oeste
+33
+1
+Aduana
+Zona 7
+555-107
+9 a.m.
+5 p.m.
+2
+Aduana
+San Pedro Tlaquepaque
+19
+2
+Aduana
+Zapopan Centro
+19
+2
+Aduana
+Tetlan
+19
+2
+Aduana
+Centro
+19
+2
+Aduana
+Norte
+30
+2
+Aduana
+Sur
+19
+2
+Aduana
+Este
+16
+2
+Aduana
+Oeste
+20
+2
+Aduana
+Aeropuerto
+4
+1
+Matriz
+Centro 8
+555-108
+12 a.m.
+11:59 p.m.
+2
+Matriz
+San Pedro Tlaquepaque
+20
+2
+Matriz
+Zapopan Centro
+20
+2
+Matriz
+Tetlan
+20
+2
+Matriz
+Centro
+5
+2
+Matriz
+Norte
+14
+2
+Matriz
+Sur
+11
+2
+Matriz
+Este
+20
+2
+Matriz
+Oeste
+19
+2
+Matriz
+Aeropuerto
+20
+2
+Matriz
+Aduana
+9
+5
+8
+5
 0
