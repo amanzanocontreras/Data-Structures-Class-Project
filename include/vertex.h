@@ -16,6 +16,7 @@ class Vertex {
 		Vertex(Branch* branch = nullptr,
 		       Vertex* next   = nullptr,
 		       Edge* headEdge = nullptr);
+		~Vertex();
 
 		Branch* getBranch() const;
 		Vertex* getNext() const;

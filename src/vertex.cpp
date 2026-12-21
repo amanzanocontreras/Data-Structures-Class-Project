@@ -3,6 +3,10 @@
 Vertex::Vertex(Branch* branch, Vertex* next, Edge* headEdge)
 	: branch(branch), next(next), headEdge(headEdge) {}
 
+Vertex::~Vertex() {
+	if (branch) delete branch;
+}
+
 Branch* Vertex::getBranch() const { return branch; }
 Vertex* Vertex::getNext() const { return next; }
 Edge* Vertex::getEdge() const { return headEdge; }
