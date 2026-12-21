@@ -4,7 +4,10 @@
 #include "cliController.h"
 
 int main() {
-	CLIController controller = CLIController( new Graph() );
+	Graph parcelService;
+
+	CLIController controller(parcelService);
 	controller.start();
+
 	return 0;
 }

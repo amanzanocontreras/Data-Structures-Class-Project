@@ -9,7 +9,7 @@
 
 class CLIController {
 	private:
-		Graph* g;
+		Graph& g;
 
 		void mainMenu();
 		void mainMenuDispatcher(int opt);
@@ -35,7 +35,7 @@ class CLIController {
 		void printHeader(const std::string& msg);
 
 	public:
-		CLIController(Graph* g);
+		explicit CLIController(Graph& g);
 		int start();
 };
 

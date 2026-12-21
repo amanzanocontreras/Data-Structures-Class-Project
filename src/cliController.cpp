@@ -7,9 +7,7 @@
 
 #include "graph.h"
 
-CLIController::CLIController(Graph* ng) {
-	g = (!ng) ? new Graph() : ng;
-}
+CLIController::CLIController(Graph& ng): g(ng) {}
 
 void CLIController::clearBuffer() {
 	std::cin.clear();
@@ -146,7 +144,7 @@ void CLIController::mainMenuDispatcher(int opt) {
 }
 
 bool CLIController::addRoute() {
-	if ( g->isEmpty() ) {
+	if ( g.isEmpty() ) {
                 std::cout << "Cannot add route. No data found so far." << std::endl;
                 return false;
         }
@@ -165,7 +163,7 @@ bool CLIController::addRoute() {
         int routeCost = getIntNumber();
         std::cout << std::endl;
 
-	bool routeAdded = g->addRoute(originName,
+	bool routeAdded = g.addRoute(originName,
 				      destinationName,
 				      routeCost);
 
@@ -209,7 +207,7 @@ bool CLIController::addBranch() {
 			       openingHour,
 			       closingHour);
 
-	bool branchAdded = g->addBranch(b);
+	bool branchAdded = g.addBranch(b);
 
 	if ( branchAdded ) {
                 std::cout << "Branch \"" << name << "\" successfully added." ;
@@ -221,20 +219,20 @@ bool CLIController::addBranch() {
 }
 
 bool CLIController::displayBranches() {
-	if ( g->isEmpty() ) {
+	if ( g.isEmpty() ) {
                 std::cout << "Could not display branches. No data found so far." << std::endl;
                 return false;
         }
 
 	printHeader("Displaying branches");
 
-	g->print();
+	g.print();
 
 	return true;
 }
 
 bool CLIController::removeRoute() {
-	if ( g->isEmpty() ) {
+	if ( g.isEmpty() ) {
 		std::cout << "Cannot perform route removal. No data found so far." << std::endl;
 		return false;
 	}
@@ -249,7 +247,7 @@ bool CLIController::removeRoute() {
         std::string destinationName = getInputLine();
         std::cout << std::endl;
 
-        bool routeRemoved = g->removeRoute(originName,
+        bool routeRemoved = g.removeRoute(originName,
                                 	   destinationName);
 
         if ( routeRemoved ) {
@@ -264,7 +262,7 @@ bool CLIController::removeRoute() {
 }
 
 bool CLIController::removeBranch() {
-	if ( g->isEmpty() ) {
+	if ( g.isEmpty() ) {
                 std::cout << "Cannot perform branch removal. No data found so far." << std::endl;
                 return false;
         }
@@ -275,7 +273,7 @@ bool CLIController::removeBranch() {
 	std::string name = getInputLine();
 	std::cout << std::endl;
 
-	bool branchRemoved = g->removeBranch(name);
+	bool branchRemoved = g.removeBranch(name);
 
 	if ( branchRemoved ) {
                 std::cout << "Branch \"" << name << "\" and all their routes have been removed." << std::endl;
@@ -287,14 +285,14 @@ bool CLIController::removeBranch() {
 }
 
 bool CLIController::clear() {
-	if ( g->isEmpty() ) {
+	if ( g.isEmpty() ) {
                 std::cout << "Cannot perform branch removal. No data found so far." << std::endl;
                 return false;
         }
 
 	printHeader("Clearing List");
 
-	g->clear();
+	g.clear();
 
 	return true;
 }
