@@ -93,7 +93,6 @@ void Graph::removeBidirectionalRoutes(Vertex* v2remove) const {
 	if ( !v2remove ) return;
 
 	Edge* v2removeEdge = v2remove->getEdge();
-	Edge* tmpEdge      = nullptr;
 
 	if ( !v2removeEdge ) return;
 
@@ -207,7 +206,8 @@ bool Graph::print() const {
 				branchRoute = branchRoute->getNext();
 			}
 			std::cout << std::endl;
-			std::cout << std::endl;
+		} else {
+			std::cout << "This branch has no routes so far." << std::endl;
 		}
 
 		it = it->getNext();
