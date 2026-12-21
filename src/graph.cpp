@@ -9,8 +9,26 @@
 
 Graph::Graph() : head(nullptr) {}
 
-bool Graph::delete_() const {
-	return false;
+Graph::~Graph() {
+	clear();
+}
+
+bool Graph::clear() {
+	if ( isEmpty() ) return false;
+
+	Vertex* it = head;
+
+	while(it) {
+		head = it->getNext();
+
+		removeBidirectionalRoutes(it);
+
+		delete it;
+
+		it = head;
+	}
+
+	return true;
 }
 
 bool Graph::isEmpty() const {
@@ -129,7 +147,6 @@ bool Graph::removeBranch(const std::string& name) {
 		if ( it->getEdge() )
 			removeBidirectionalRoutes(it);
 
-		delete lb;
 		delete it;
 
 		return true;

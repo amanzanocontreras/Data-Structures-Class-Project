@@ -9,13 +9,15 @@
 class Graph {
 	private:
 		Vertex* head; // Singly-linked Vertex list
-		bool delete_() const;
 		Vertex* findVertex(const std::string& name) const;
 		void removeBidirectionalRoutes(Vertex* v) const;
 		bool removeRoute2Dest(Vertex* origin, Vertex* destination) const;
 
 	public:
 		Graph();
+		~Graph();
+
+		bool clear();
 
 		Branch* search(const std::string& name) const;
 		bool isEmpty() const;
