@@ -104,6 +104,7 @@ void CLIController::mainMenu() {
 
 		std::cout << ": ";
 		opt = getIntNumber(0, 8);
+		std::cout << std::endl;
 
 		mainMenuDispatcher(opt);
 
@@ -292,6 +293,9 @@ bool CLIController::clear() {
         }
 
 	printHeader("Clearing List");
+
+	g->clear();
+
 	return true;
 }
 
