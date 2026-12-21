@@ -271,6 +271,19 @@ bool CLIController::removeBranch() {
         }
 
 	printHeader("Removing Branch");
+
+	std::cout << "Branch Name: ";
+	std::string name = getInputLine();
+	std::cout << std::endl;
+
+	bool branchRemoved = g->removeBranch(name);
+
+	if ( branchRemoved ) {
+                std::cout << "Branch \"" << name << "\" and all their routes have been removed." << std::endl;
+        } else {
+                std::cout << "Could not remove branch. Please verify provided branch name." << std::endl;
+        }
+
 	return true;
 }
 
