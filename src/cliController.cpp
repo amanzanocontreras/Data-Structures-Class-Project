@@ -4,6 +4,7 @@
 #include <string>
 #include <stdexcept>
 #include <limits>
+#include <algorithm>
 
 #include "graph.h"
 
@@ -20,6 +21,14 @@ std::string CLIController::getInputLine(bool allowEmptyLine) {
 		std::getline(std::cin, inp);
 
 	return inp;
+}
+
+std::string CLIController::strToUpper(std::string str) {
+	std::transform(str.begin(),
+                   str.end(),
+                   str.begin(),
+                   [](unsigned char c) { return static_cast<char>(std::toupper(c)); });
+	return str;
 }
 
 int CLIController::getIntNumber(int start, int end) {
@@ -152,11 +161,11 @@ bool CLIController::addRoute() {
 	printHeader("Adding Route");
 
 	std::cout << "Origin Branch Name: ";
-        std::string originName = getInputLine();
+        std::string originName = strToUpper( getInputLine() );
         std::cout << std::endl;
 
 	std::cout << "Destination Branch Name: ";
-        std::string destinationName = getInputLine();
+        std::string destinationName = strToUpper( getInputLine() );
         std::cout << std::endl;
 
 	std::cout << "Route cost: ";
@@ -182,7 +191,8 @@ bool CLIController::addBranch() {
 	printHeader("Adding Branch");
 
 	std::cout << "Branch Name: ";
-	std::string name = getInputLine();
+	std::string name = strToUpper( getInputLine() );
+
 	std::cout << std::endl;
 
 	std::cout << "Direction: ";
@@ -240,11 +250,12 @@ bool CLIController::removeRoute() {
 	printHeader("Removing Route");
 
 	std::cout << "Origin Branch Name: ";
-        std::string originName = getInputLine();
+        std::string originName = strToUpper( getInputLine() );
+
         std::cout << std::endl;
 
         std::cout << "Destination Branch Name: ";
-        std::string destinationName = getInputLine();
+        std::string destinationName = strToUpper( getInputLine() );
         std::cout << std::endl;
 
         bool routeRemoved = g.removeRoute(originName,
@@ -270,7 +281,7 @@ bool CLIController::removeBranch() {
 	printHeader("Removing Branch");
 
 	std::cout << "Branch Name: ";
-	std::string name = getInputLine();
+	std::string name = strToUpper( getInputLine() );
 	std::cout << std::endl;
 
 	bool branchRemoved = g.removeBranch(name);
