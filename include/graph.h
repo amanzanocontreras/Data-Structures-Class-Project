@@ -20,6 +20,7 @@ class Graph {
 		bool clear();
 
 		Branch* search(const std::string& name) const;
+		bool branchExists(const std::string& name) const;
 		bool isEmpty() const;
 
 		bool addBranch(Branch* b);

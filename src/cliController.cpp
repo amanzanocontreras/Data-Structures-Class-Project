@@ -195,6 +195,11 @@ bool CLIController::addBranch() {
 
 	std::cout << std::endl;
 
+	if ( g.branchExists(name) ) {
+		std::cout << "Could not add branch as it already exists.";
+		return false;
+	}
+
 	std::cout << "Direction: ";
         std::string direction = getInputLine();
         std::cout << std::endl;

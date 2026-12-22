@@ -59,6 +59,12 @@ Branch* Graph::search(const std::string& name) const {
 	return nullptr;
 }
 
+bool Graph::branchExists(const std::string& name) const {
+	Branch* b = search(name);
+
+	return ( b != nullptr );
+}
+
 bool Graph::addBranch(Branch* b) {
 	if ( isEmpty() ) {
 		head = new Vertex();
