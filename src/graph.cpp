@@ -65,6 +65,28 @@ bool Graph::branchExists(const std::string& name) const {
 	return ( b != nullptr );
 }
 
+bool Graph::routeExists(const std::string& origin, const std::string& destination) const {
+	Vertex* originV = findVertex(origin);
+
+	if ( !originV ) return false;
+
+	Edge*   it = originV->getEdge();
+	Branch* lb = nullptr;
+
+	while (it) {
+		lb = it->getDestination()->getBranch();
+
+		if ( !lb || !(lb->getName() == destination) ) {
+			it  = it->getNext();
+			continue;
+		}
+
+		return true;
+	}
+
+	return false;
+}
+
 bool Graph::addBranch(Branch* b) {
 	if ( isEmpty() ) {
 		head = new Vertex();

@@ -21,6 +21,7 @@ class Graph {
 
 		Branch* search(const std::string& name) const;
 		bool branchExists(const std::string& name) const;
+		bool routeExists(const std::string& origin, const std::string& destination) const;
 		bool isEmpty() const;
 
 		bool addBranch(Branch* b);

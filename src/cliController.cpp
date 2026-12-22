@@ -168,6 +168,16 @@ bool CLIController::addRoute() {
 	std::string destinationName = strToUpper( getInputLine() );
 	std::cout << std::endl;
 
+	if ( originName == destinationName ) {
+		std::cout << "Origin and destination cannot be the same.";
+		return false;
+	}
+
+	if ( g.routeExists(originName, destinationName) ) {
+		std::cout << "Could not add route as it already exists.";
+		return false;
+	}
+
 	std::cout << "Route cost: ";
 	int routeCost = getIntNumber();
 	std::cout << std::endl;
