@@ -12,7 +12,7 @@ CLIController::CLIController(Graph& ng): g(ng) {}
 
 void CLIController::clearBuffer() {
 	std::cin.clear();
-        std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+	std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
 }
 
 std::string CLIController::getInputLine(bool allowEmptyLine) {
@@ -25,9 +25,9 @@ std::string CLIController::getInputLine(bool allowEmptyLine) {
 
 std::string CLIController::strToUpper(std::string str) {
 	std::transform(str.begin(),
-                   str.end(),
-                   str.begin(),
-                   [](unsigned char c) { return static_cast<char>(std::toupper(c)); });
+		       str.end(),
+		       str.begin(),
+		       [](unsigned char c) { return static_cast<char>(std::toupper(c)); });
 	return str;
 }
 
@@ -154,27 +154,27 @@ void CLIController::mainMenuDispatcher(int opt) {
 
 bool CLIController::addRoute() {
 	if ( g.isEmpty() ) {
-                std::cout << "Cannot add route. No data found so far." << std::endl;
-                return false;
-        }
+		std::cout << "Cannot add route. No data found so far." << std::endl;
+		return false;
+	}
 
 	printHeader("Adding Route");
 
 	std::cout << "Origin Branch Name: ";
-        std::string originName = strToUpper( getInputLine() );
-        std::cout << std::endl;
+	std::string originName = strToUpper( getInputLine() );
+	std::cout << std::endl;
 
 	std::cout << "Destination Branch Name: ";
-        std::string destinationName = strToUpper( getInputLine() );
-        std::cout << std::endl;
+	std::string destinationName = strToUpper( getInputLine() );
+	std::cout << std::endl;
 
 	std::cout << "Route cost: ";
-        int routeCost = getIntNumber();
-        std::cout << std::endl;
+	int routeCost = getIntNumber();
+	std::cout << std::endl;
 
 	bool routeAdded = g.addRoute(originName,
-				      destinationName,
-				      routeCost);
+				     destinationName,
+				     routeCost);
 
 	if ( routeAdded ) {
 		std::cout << "Route from \"" << originName << "\" to \"" << destinationName << "\" added." ;
@@ -201,20 +201,20 @@ bool CLIController::addBranch() {
 	}
 
 	std::cout << "Direction: ";
-        std::string direction = getInputLine();
-        std::cout << std::endl;
+	std::string direction = getInputLine();
+	std::cout << std::endl;
 
 	std::cout << "Phone Number: ";
-        std::string phoneNumber = getInputLine();
-        std::cout << std::endl;
+	std::string phoneNumber = getInputLine();
+	std::cout << std::endl;
 
 	std::cout << "Opening Hour: ";
-        std::string openingHour = getInputLine();
-        std::cout << std::endl;
+	std::string openingHour = getInputLine();
+	std::cout << std::endl;
 
 	std::cout << "Closing Hour: ";
-        std::string closingHour = getInputLine();
-        std::cout << std::endl;
+	std::string closingHour = getInputLine();
+	std::cout << std::endl;
 
 	Branch* b = new Branch(name, 
 			       direction,
@@ -225,19 +225,19 @@ bool CLIController::addBranch() {
 	bool branchAdded = g.addBranch(b);
 
 	if ( branchAdded ) {
-                std::cout << "Branch \"" << name << "\" successfully added." ;
-        } else {
-                std::cout << "Could not add Branch. Please try again later.";
-        }
+		std::cout << "Branch \"" << name << "\" successfully added." ;
+	} else {
+		std::cout << "Could not add Branch. Please try again later.";
+	}
 
 	return branchAdded;
 }
 
 bool CLIController::displayBranches() {
 	if ( g.isEmpty() ) {
-                std::cout << "Could not display branches. No data found so far." << std::endl;
-                return false;
-        }
+		std::cout << "Could not display branches. No data found so far." << std::endl;
+		return false;
+	}
 
 	printHeader("Displaying branches");
 
@@ -255,33 +255,33 @@ bool CLIController::removeRoute() {
 	printHeader("Removing Route");
 
 	std::cout << "Origin Branch Name: ";
-        std::string originName = strToUpper( getInputLine() );
+	std::string originName = strToUpper( getInputLine() );
 
-        std::cout << std::endl;
+	std::cout << std::endl;
 
-        std::cout << "Destination Branch Name: ";
-        std::string destinationName = strToUpper( getInputLine() );
-        std::cout << std::endl;
+	std::cout << "Destination Branch Name: ";
+	std::string destinationName = strToUpper( getInputLine() );
+	std::cout << std::endl;
 
-        bool routeRemoved = g.removeRoute(originName,
-                                	   destinationName);
+	bool routeRemoved = g.removeRoute(originName,
+					  destinationName);
 
-        if ( routeRemoved ) {
-                std::cout << "Route from \"" << originName << "\" to \"" << destinationName << "\" removed." ;
-        } else {
-                std::cout << "Could not remove route. Please verify provided branch names.";
-        }
+	if ( routeRemoved ) {
+		std::cout << "Route from \"" << originName << "\" to \"" << destinationName << "\" removed." ;
+	} else {
+		std::cout << "Could not remove route. Please verify provided branch names.";
+	}
 
-        std::cout << std::endl;
+	std::cout << std::endl;
 
-        return routeRemoved;
+	return routeRemoved;
 }
 
 bool CLIController::removeBranch() {
 	if ( g.isEmpty() ) {
-                std::cout << "Cannot perform branch removal. No data found so far." << std::endl;
-                return false;
-        }
+		std::cout << "Cannot perform branch removal. No data found so far." << std::endl;
+		return false;
+	}
 
 	printHeader("Removing Branch");
 
@@ -292,19 +292,19 @@ bool CLIController::removeBranch() {
 	bool branchRemoved = g.removeBranch(name);
 
 	if ( branchRemoved ) {
-                std::cout << "Branch \"" << name << "\" and all their routes have been removed." << std::endl;
-        } else {
-                std::cout << "Could not remove branch. Please verify provided branch name." << std::endl;
-        }
+		std::cout << "Branch \"" << name << "\" and all their routes have been removed." << std::endl;
+	} else {
+		std::cout << "Could not remove branch. Please verify provided branch name." << std::endl;
+	}
 
 	return true;
 }
 
 bool CLIController::clear() {
 	if ( g.isEmpty() ) {
-                std::cout << "Cannot perform branch removal. No data found so far." << std::endl;
-                return false;
-        }
+		std::cout << "Cannot perform branch removal. No data found so far." << std::endl;
+		return false;
+	}
 
 	printHeader("Clearing List");
 
