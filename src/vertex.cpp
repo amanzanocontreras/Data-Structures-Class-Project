@@ -5,6 +5,13 @@ Vertex::Vertex(Branch* branch, Vertex* next, Edge* headEdge)
 
 Vertex::~Vertex() {
 	if (branch) delete branch;
+
+	Edge* aux = headEdge;
+	while(aux) {
+		headEdge = aux->getNext();
+		delete aux;
+		aux = headEdge;
+	}
 }
 
 Branch* Vertex::getBranch() const { return branch; }
