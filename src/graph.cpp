@@ -172,12 +172,12 @@ bool Graph::removeRoute2Dest(Vertex* origin, Vertex* destination) const {
 			if ( auxEdge == origin->getEdge() ) 
 				origin->setEdge( auxEdge->getNext() );
 
-                        if ( preEdge )
+			if ( preEdge )
 				preEdge->setNext( auxEdge->getNext() );
 
-                        delete auxEdge;
-                        return true;
-                }
+			delete auxEdge;
+			return true;
+		}
 		preEdge = auxEdge;
                 auxEdge = auxEdge->getNext();
 	}
