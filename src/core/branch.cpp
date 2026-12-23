@@ -1,6 +1,6 @@
 #include <string>
 
-#include "branch.h"
+#include "core/branch.h"
 
 Branch::Branch(const std::string& name,
 	       const std::string& direction,

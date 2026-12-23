@@ -1,4 +1,4 @@
-#include "vertex.h"
+#include "core/vertex.h"
 
 Vertex::Vertex(Branch* branch, Vertex* next, Edge* headEdge)
 	: branch(branch), next(next), headEdge(headEdge) {}

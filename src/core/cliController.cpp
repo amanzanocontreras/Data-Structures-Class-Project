@@ -1,4 +1,4 @@
-#include "cliController.h"
+#include "core/cliController.h"
 
 #include <iostream>
 #include <string>
@@ -6,7 +6,7 @@
 #include <limits>
 #include <algorithm>
 
-#include "graph.h"
+#include "core/graph.h"
 
 CLIController::CLIController(Graph& ng): g(ng) {}
 

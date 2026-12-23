@@ -1,4 +1,4 @@
-#include "edge.h"
+#include "core/edge.h"
 
 Edge::Edge(Vertex* destination, int weight, Edge* next)
 	: weight(weight), next(next), destination(destination) {}

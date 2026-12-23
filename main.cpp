@@ -1,7 +1,7 @@
 #include <iostream>
 
-#include "graph.h"
-#include "cliController.h"
+#include "core/graph.h"
+#include "core/cliController.h"
 
 int main() {
 	Graph parcelService;

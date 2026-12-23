@@ -1,11 +1,11 @@
-#include "graph.h"
+#include "core/graph.h"
 
 #include <string>
 #include <iostream>
 
-#include "vertex.h"
-#include "edge.h"
-#include "branch.h"
+#include "core/vertex.h"
+#include "core/edge.h"
+#include "core/branch.h"
 
 Graph::Graph() : head(nullptr) {}
 
